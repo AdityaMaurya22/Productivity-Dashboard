@@ -1,0 +1,577 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+
+@font-face{
+    font-family: "normal";
+    src: url(../domproject/Roboto/static/Roboto-Regular.ttf);
+}
+
+@font-face{
+    font-family: "bold";
+    src: url(../domproject/Roboto/static/Roboto/Bold.ttf);
+}
+
+@font-face{
+    font-family: "thin";
+    src: url(../domproject/Roboto/static/Roboto/Thin.ttf);
+}
+
+:root{
+    --pri:#696FC7;
+    --sec:#A7AAE1;
+    --ter1:#F5D3C4;
+    --ter2:#F2AEBB;
+    --green: #87df92;
+    --blue: #87bdf2;
+}
+
+main{
+    height:100%;
+    width:100%;
+    background-color: var(--pri);
+    font-size: 5rem;
+}
+
+.allElem{
+    width:100%;
+    height:100%;
+    padding:2rem 4rem;
+    position:absolute;
+    font-family: "normal";
+}
+
+.allElem .allFeatures{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.allElem nav{
+    height: 10%;
+    width:100%;
+    border-radius: 1rem;
+    background-color: var(--sec);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+}
+
+.allElem nav h1{
+    font-size: 2rem;
+    color: var(--ter1);
+    padding:0rem 2rem;
+}
+
+.allElem nav button{
+    padding:0.5rem 1rem;
+    background-color: var(--pri);
+    border:none;
+    color:var(--ter1);
+    font-size: 1.2rem;
+    margin-right: 2rem;
+    cursor:pointer;
+    border-radius: 0.5rem;
+    box-shadow: black 4px 4px 0px 0px;
+}
+
+.allElem nav button:active{
+    scale:0.98;
+    box-shadow: black 2px 2px 0px 0px;
+}
+
+
+
+.head{
+    width: 100%;
+    height: 40%;
+    background-color: #fff;
+    margin-bottom: 2rem;
+    border-radius: 1rem;
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem;
+    background-image: url("https://images.pexels.com/photos/3015386/pexels-photo-3015386.jpeg");
+    background-size: cover;
+    background-position: bottom;
+    background-repeat: no-repeat;
+}
+
+.head h2{
+    font-size: 4rem;
+    color: white;
+    padding: 0rem 2rem;
+}
+
+.head h3{
+    font-size: 1.5rem;
+    color: white;
+    padding: 0rem 2rem;
+}
+
+.head h4{
+    font-size: 1.2rem;
+    color: white;
+    padding: 0rem 2rem;
+}
+
+.elem{
+    height:18rem;
+    width:16rem;
+    overflow: hidden;
+    border-radius: 1rem;
+    position: relative;
+    font-family: "normal";
+    color:white;
+    cursor:pointer;
+}
+
+.elem img{
+    width:100%;
+    height:100%;
+    object-fit: cover;
+    object-position:bottom;
+}
+
+.elem h2{
+    position:absolute;
+    bottom:5%;
+    right:2%;
+    font-size: 2rem;
+}
+
+.elem:active{
+    scale:0.98;
+}
+
+.fullElem{
+    height:100%;
+    width:100%;
+    background-color: var(--pri);
+    font-size: 2rem;
+    font-family: "normal";
+    padding:2rem;
+    display: none;
+    position:absolute;
+}
+
+.fullElem .heading{
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    padding:0rem 2rem;
+    color:var(--ter1);
+}
+
+.back{
+    background-color: red;
+    font-size: 1.5rem;
+    border-radius: 0.5rem;
+    border:none;
+    color:white;
+    padding:0.5rem;
+    cursor:pointer;
+}
+
+.back:active{
+    scale:0.98;
+}
+
+.todopg .todo-container{
+    height:35rem;
+    width:100%;
+    border-radius: 2rem;
+    margin:2rem 0rem 0rem 0rem;
+    display: flex;
+    gap:2rem;
+    justify-content: space-between;
+}
+
+.todopg .todo-container .todoform{
+    height:100%;
+    width:30%;
+    background-color: var(--sec);
+    border-radius: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding:1.5rem;
+}
+
+.todopg .todo-container .todoform input{
+    height:3rem;
+    width:100%;
+    border-radius: 0.5rem;
+    border:none;
+    font-size: 1.5rem;
+    padding:0rem 1rem 0rem 1rem;
+    background-color: var(--pri);
+    color:var(--ter1);
+}
+
+.todopg .todo-container .todoform input::placeholder{
+    color: var(--ter1);
+}
+
+.todopg .todo-container .todoform textarea{
+    height:16rem;
+    width:100%;
+    border-radius: 0.5rem;
+    border:none;
+    font-size: 1.5rem;
+    padding:1rem;
+    margin:1rem 0rem 1rem 0rem;
+    background-color: var(--pri);
+    color:var(--ter1);
+    resize: none;
+}
+
+.todopg .todo-container .todoform textarea::placeholder{
+    color: var(--ter1);
+}
+
+.todopg .todo-container .todoform button{
+    height: 3rem;
+    width:100%;
+    background-color: var(--pri);
+    border:none;
+    border-radius: 0.5rem;  
+    color:var(--ter1);
+    font-size: 1.5rem;
+    cursor:pointer;
+}
+
+.todopg .todo-container .todoform button:active{
+    scale:0.98;
+}
+
+.todopg .todo-container .todolist{
+    height:100%;
+    width:70%;
+    background-color: var(--sec);
+    border-radius: 1rem;
+    padding:1.5rem;
+    overflow-y: scroll;
+    scrollbar-width: none;
+}
+
+.todopg .todo-container .todolist .task{
+    width:100%;
+    height:5rem;
+    background-color: var(--pri);
+    border-radius: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:2rem;
+    font-size: 1.5rem;
+    color:var(--ter1);
+    margin-bottom: 0.5rem;
+}
+
+.todopg .todo-container .todolist .task button{
+    padding:0.5rem;
+    background-color: var(--ter2);
+    font-size: 1.2rem;
+    border:none;
+    border-radius: 0.5rem;
+    color:black;
+}
+
+.todopg .todo-container .todolist .task button:active{
+    scale:0.98;
+}
+
+.checklist{
+    display: flex;
+    align-items: center;
+    gap:1rem;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+    color:black;
+}
+
+.checklist #check{
+    width:1.5rem;
+    height:1.5rem;
+    cursor:pointer;
+}
+
+.todopg .todo-container .todolist .task h2{
+    display: flex;
+    align-items: center;
+    gap:0.5rem;
+}
+
+.todopg .todo-container .todolist .task h2 .true{
+    background-color: rgb(239, 0, 0);
+    padding:0.2rem;
+    font-size: 0.8rem;
+    border-radius: 1rem;
+}
+
+.todopg .todo-container .todolist .task h2 .false{
+    display: none;
+}
+
+.daily-container{
+    width: 100%;
+    background-color: var(--sec);
+    height:85%;
+    margin:2rem 0rem;
+    border-radius: 1rem;
+    padding:1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    overflow-y: scroll;
+    scrollbar-width: none;
+    gap:1rem;
+    justify-content: space-between;
+}
+
+.daily-planner-time{
+    width:49%;
+    background-color: var(--pri);
+    border-radius: 1rem;
+    color:var(--ter1);
+    height:5.5rem;
+    padding:0rem 1rem;
+}
+
+.daily-planner-time p{
+    font-size: 1.5rem;
+    margin-top: 0.5rem;
+}
+
+.daily-planner-time input{
+    width:100%;
+    height:2rem;
+    background-color: var(--pri);
+    border:none;
+    border-radius: 0.5rem;
+    padding:0rem 0.5rem;
+    font-size: 1.5rem;
+    color: var(--ter2);
+}
+
+.daily-planner-time input::placeholder{
+    color: var(--ter2);
+}
+
+.daily-planner-time input:focus{
+    outline: none;
+}
+
+.motipg{
+    position: relative;
+}
+
+.motivation-container{
+    height: 30rem;
+    width: 40rem;
+    background-color: var(--sec);
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%,-50%);
+    border-radius: 1.5rem;
+    padding: 2rem;
+}
+
+.motivation-container .motivation-box{
+    height:100%;
+    width:100%;
+    background-color: var(--pri);
+    border-radius: 1.5rem;
+    box-shadow: #aaade3 0px 0px 150px 100px;
+    overflow: hidden;
+    padding: 1rem;
+}
+
+.motivation-container .motivation-box .motivation1{
+    padding: 1.5rem 2rem;
+    height: 20%;
+    width: 100%;
+    color: var(--ter1);
+    font-size: 1.5rem;
+    background-color: var(--sec);
+    border-radius: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.motivation-container .motivation-box .motivation2{
+    height:70%;
+    width:100%;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--ter2);
+}
+
+.motivation-container .motivation-box .motivation3 {
+    height:10%;
+    width:100%;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    font-size: 1.5rem;
+    color: var(--ter1);
+}
+
+.promopg{
+    position: relative; 
+}
+
+.promopg .pomo-timer{
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+}
+
+.promopg .pomo-timer h1{
+    color: var(--ter2);
+    font-size: 9rem;
+    margin-bottom: 1rem;
+}
+
+.promopg .pomo-timer button{
+    padding: 0.7rem 2rem;
+    background-color: var(--sec);
+    border: none;
+    color: black;
+    font-size: 1.3rem;
+    margin: 0px 0.5rem;
+    font-weight: 700;
+    box-shadow: black 4px 4px 0px 0px;
+    transition: all 0.1s ease;
+}
+
+.promopg .pomo-timer button:active{
+    scale: 0.95;
+    box-shadow: black 2px 2px 0px 0px;
+}
+
+.promopg .session{
+    position:absolute;
+    top:25%;
+    left:50%;
+    color: white;
+    transform: translate(-50%,0%);
+    padding: 0.5rem 1rem;
+    background-color: var(--green);
+}
+
+.goalContainer{
+    height: 35rem;
+    width: 100%;
+    background-color: var(--sec);
+    margin-top: 3rem;
+    padding: 2rem;
+    border-radius: 1rem;
+}
+
+.goalContainer .goalForm{
+    height: 15%;
+    background-color: var(--pri);
+    border-radius: 1rem;
+    padding: 1rem 2rem;
+}
+
+.goalContainer .goalForm form{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.goalContainer .goalForm form input{
+    width: 50%;
+    height: 2.5rem;
+    border-radius: 0.5rem;
+    border: none;
+    padding: 0rem 1rem;
+    background-color: var(--sec);
+    color: var(--ter1);
+    font-size: 1.5rem;
+}
+
+.goalContainer .goalForm form input::placeholder{
+    color: var(--ter1);
+}
+
+.goalContainer .goalForm button{
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem;
+    border: none;
+    background-color: var(--sec);
+    color: var(--ter1);
+    font-size: 1.2rem;
+    cursor: pointer;
+    box-shadow: black 4px 4px 0px 0px;
+}
+
+.goalContainer .goalForm button:active{
+    scale: 0.98;
+    box-shadow: black 2px 2px 0px 0px;
+}
+
+
+.goalList{
+    height: 80%;
+    width: 100%;
+    background-color: var(--pri);
+    border-radius: 1rem;
+    margin-top: 2rem;
+    padding: 1rem;
+    overflow-y: scroll;
+    scrollbar-width: none;
+}
+
+.goalList .goal{
+    width: 100%;
+    height: 4rem;
+    background-color: var(--sec);
+    border-radius: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0rem 1rem;
+    font-size: 1.5rem;
+    color: var(--ter1);
+    margin-bottom: 0.5rem;
+}
+
+.goalList .goal button{
+    padding: 0.5rem;
+    background-color: var(--ter2);
+    font-size: 1.2rem;
+    border:none;
+    border-radius: 0.5rem;
+    color:black;
+    cursor: pointer;
+}
+
+.goalList .goal button:active{
+    scale:0.98;
+}
+
+
+
+
+
+
